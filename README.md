@@ -68,6 +68,7 @@ Share the list with your classmates, your friends and everyone :)
 
 
 ## Tutorial Websites
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for searching arXiv algorithms and data structures papers.
 > Awesome websites with great tutorials.
 
 | ☆ | Name | Description |
