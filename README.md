@@ -236,6 +236,7 @@ Paste your codes at [ideone](https://ideone.com/), [pastebin](https://pastebin.c
 | ★★☆ | [bobogei81123/bcw_codebook](https://github.com/bobogei81123/bcw_codebook), by team bcw0x1bd2 (darkhh, bobogei81123, step5) from National Taiwan University | bcw0x1bd2 represented National Taiwan University for the 2016 ACM-ICPC World Finals. This notebook contains robust implementations for advanced data structures and algorithms. |
 | ★☆☆ | [foreverbell/acm-icpc-cheat-sheet](https://github.com/foreverbell/acm-icpc-cheat-sheet), by foreverbell (foreverbell) | A notebook with some advanced data structures and algorithms including some from the China informatics scene. |
 | ★☆☆ | [igor's code archive](http://shygypsy.com/tools/), by Igor Naverniouk (Abednego) | A good notebook by Igor Naverniouk who is currently a software engineer at Google and part of the Google Code Jam team. |
+| ★☆☆ | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet), by Daksh Jain (@Dash10107) | CI-verified competitive programming and DSA templates in Python, C++20, and Java (including Library Checker tests, pure-Python `SortedList`, stress tester, CLI, and VS Code snippets). |
 
 
 ## Language Specifics
